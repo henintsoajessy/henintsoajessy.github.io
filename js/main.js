@@ -36,9 +36,4 @@ if(matchMedia('(pointer:fine) and (prefers-reduced-motion:no-preference)').match
 /* Vidéos (liens dans textes.json) */
 document.querySelectorAll('[data-video]').forEach(c=>{const go=()=>open(c.dataset.video,'_blank','noopener');c.onclick=go;c.onkeydown=e=>{if(e.key==='Enter')go()}});
 
-/* Formulaire : ouvre la messagerie du visiteur avec le message prérempli */
-const form=$('#form');
-form.onsubmit=e=>{e.preventDefault();const v=id=>$('#f-'+id).value;
-  const to=$('.btn-mail').href;
-  location.href=`${to}?subject=${encodeURIComponent('Projet : '+v('type'))}&body=${encodeURIComponent(v('msg')+'\n\n'+v('nom')+' ('+v('mail')+')')}`;
-  form.classList.add('sent')};
+/* Formulaire : envoi direct via FormSubmit (message reçu dans la boîte du monteur) */
