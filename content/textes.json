@@ -1,0 +1,86 @@
+{
+  "h1_metier": "Monteur vidéo freelance à Madagascar",
+  "h1_ligne1": "Des vidéos qu’on",
+  "h1_ligne2": "regarde jusqu’au bout.",
+  "badge": "Disponible pour de nouveaux projets",
+  "accroche": "Vous avez des rushes, j’en fais une vidéo qui retient l’attention : publicités, clips, Reels, TikTok et formats longs. Montage, couleur, motion design et son, avec un seul interlocuteur.",
+  "cta1": "Voir mes réalisations",
+  "cta2": "Demander un devis",
+  "stat1": "Projets montés",
+  "stat3": "Livraison moyenne",
+  "titre_projets": "Montages vidéo récents",
+  "titre_services": "Services de montage vidéo",
+  "s0t": "Montage vidéo",
+  "s0p": "Publicités, clips, interviews et vidéos d’entreprise, rythmés pour que l’on reste jusqu’à la fin.",
+  "s1t": "Étalonnage",
+  "s1p": "Des couleurs cohérentes et une ambiance cinéma qui donnent de la valeur à votre image.",
+  "s2t": "Motion design",
+  "s2p": "Titres animés, sous-titres et transitions After Effects qui rendent le message clair.",
+  "s3t": "Sound design",
+  "s3p": "Voix nettoyées, bruitages et mixage : un son propre sur téléphone comme sur grand écran.",
+  "faq_titre": "Questions fréquentes",
+  "apropos_titre": "Le montage décide si on reste <em>ou si on part</em>",
+  "apropos": "Je m’appelle Henintsoa Jessy, monteur vidéo basé à Antananarivo. Je travaille à distance avec des créateurs, des marques et des productions. Je cherche d’abord ce que votre vidéo doit provoquer, puis je choisis chaque coupe pour y arriver.",
+  "contact_titre": "Parlons de votre <em>prochaine vidéo.</em>",
+  "contact_texte": "Décrivez votre projet en quelques lignes. Je réponds sous 24 h.",
+  "email": "hello@henintsoajessy.com",
+  "seo_titre": "Monteur vidéo freelance à Madagascar | Henintsoa Jessy",
+  "seo_description": "Henintsoa Jessy, monteur vidéo freelance à Antananarivo : publicités, clips, Reels et formats longs. Montage, étalonnage, motion design. Devis sous 24 h.",
+  "url": "https://VOTRE-DOMAINE.com/",
+  "projets": [
+    {
+      "cat": "Clip musical",
+      "titre": "Néon Nights, clip officiel",
+      "infos": "Montage, étalonnage, After Effects",
+      "format": "r-wide",
+      "fond": "t1",
+      "video": ""
+    },
+    {
+      "cat": "Publicité",
+      "titre": "Campagne produit 30 s",
+      "infos": "Motion design, couleur",
+      "format": "r-half",
+      "fond": "t2",
+      "video": ""
+    },
+    {
+      "cat": "Documentaire",
+      "titre": "Terres hautes, extrait",
+      "infos": "Récit, sound design",
+      "format": "r-third",
+      "fond": "t3",
+      "video": ""
+    },
+    {
+      "cat": "Réseaux sociaux",
+      "titre": "Série verticale",
+      "infos": "12 épisodes, sous-titres",
+      "format": "r-third",
+      "fond": "t4",
+      "video": ""
+    },
+    {
+      "cat": "Entreprise",
+      "titre": "Aftermovie Summit 2026",
+      "infos": "Multicaméra, étalonnage",
+      "format": "r-third",
+      "fond": "t5",
+      "video": ""
+    }
+  ],
+  "faq": [
+    [
+      "Quels types de vidéos montez-vous ?",
+      "Publicités, clips musicaux, contenus pour les réseaux sociaux, documentaires, interviews et vidéos d’entreprise."
+    ],
+    [
+      "Travaillez-vous à distance ?",
+      "Oui. Je suis basé à Antananarivo et les fichiers s’échangent en ligne, où que vous soyez."
+    ],
+    [
+      "En combien de temps recevrai-je ma vidéo ?",
+      "La livraison moyenne est de 48 h. Le délai exact est fixé avec vous avant de commencer."
+    ]
+  ]
+}

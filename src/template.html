@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{seo_titre}}</title>
+<meta name="description" content="{{seo_description}}">
+<link rel="canonical" href="{{url}}">
+<meta property="og:type" content="website"><meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="{{seo_titre}}"><meta property="og:description" content="{{seo_description}}">
+<meta property="og:url" content="{{url}}"><meta property="og:image" content="{{url}}images/photo.png">
+<script type="application/ld+json">{{jsonld}}</script>
+<script>try{if(!sessionStorage.getItem('intro')&&!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('intro-on')}catch(e){}document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/effets.css">
+</head>
+<body>
+<div id="intro" aria-hidden="true"><div class="slate"><i class="stick"></i><div><small>Monteur vidéo</small><b>Henintsoa Jessy</b><span>Scène 01, prise 01</span></div></div></div>
+
+<nav>
+  <div class="wrap nav-in">
+    <a href="#" class="logo">HENINTSOA<i>.</i>JESSY</a>
+    <div class="nav-links">
+      <a href="#showreel">Travaux</a>
+      <a href="#services">Services</a>
+      <a href="#parcours">Parcours</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <a href="#contact" class="nav-cta">Démarrer un projet
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M7 17L17 7M9 7h8v8"/></svg>
+    </a>
+  </div>
+</nav>
+
+<main><header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="badge">{{badge}}</span>
+      <h1><span class="h1-kw">{{h1_metier}}</span><span class="l"><span>{{h1_ligne1}}</span></span><span class="l"><span><em>{{h1_ligne2}}</em></span></span></h1>
+      <p class="hero-sub">{{accroche}}</p>
+      <div class="hero-ctas">
+        <a href="#showreel" class="btn btn-o">{{cta1}}
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M7 17L17 7M9 7h8v8"/></svg>
+        </a>
+        <a href="#contact" class="btn btn-g">{{cta2}}</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b>120<i>+</i></b><small>{{stat1}}</small></div>
+        <div class="stat"><b>5<i> ans</i></b><small>D'expérience</small></div>
+        <div class="stat"><b>48h</b><small>{{stat3}}</small></div>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <div class="frame"><img src="images/photo.png" width="896" height="1119" alt="Henintsoa Jessy, monteur vidéo"></div>
+      <span class="avail">Disponible — Freelance</span>
+      <div class="tag">
+        <span class="play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+        <span><b>Showreel 2026</b><small>Le meilleur de l’année</small></span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track"><span><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15h4M13 15h4"/></svg>Sous-titres</span><span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor" stroke="none"/></svg>Grade</span><span><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.6 7.6L20 20M8.6 16.4L20 4"/></svg>Cut</span><span><svg viewBox="0 0 24 24"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg>Étalonnage</span><span><svg viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg>Motion Design</span><span><svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16.5 8.5a5 5 0 0 1 0 7"/></svg>Sound Design</span><span><svg viewBox="0 0 24 24"><path d="M4 10v4M8 7v10M12 4v16M16 7v10M20 10v4"/></svg>Rythme</span><span><svg viewBox="0 0 24 24"><rect x="2" y="7" width="13" height="10" rx="2"/><path d="M15 11l7-4v10l-7-4"/></svg>Multi-caméra</span>
+  </div>
+</div>
+
+<section id="showreel">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="tag">Travaux sélectionnés</span><h2>{{titre_projets}}</h2></div>
+      <a href="#contact" class="link">Voir tous les projets →</a>
+    </div>
+    <div class="reel-grid">{{projets}}</div>
+  </div>
+</section>
+
+<section id="services" class="svc-sec">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="tag">Ce que je fais</span><h2>{{titre_services}}</h2></div>
+    </div>
+    <div class="svc-grid">
+      <div class="svc reveal">
+        <span class="num">01</span>
+        <h3>{{s0t}}</h3><p>{{s0p}}</p><span class="arr"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
+      </div>
+      <div class="svc reveal">
+        <span class="num">02</span>
+        <h3>{{s1t}}</h3><p>{{s1p}}</p><span class="arr"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
+      </div>
+      <div class="svc reveal">
+        <span class="num">03</span>
+        <h3>{{s2t}}</h3><p>{{s2p}}</p><span class="arr"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
+      </div>
+      <div class="svc reveal">
+        <span class="num">04</span>
+        <h3>{{s3t}}</h3><p>{{s3p}}</p><span class="arr"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="parcours">
+  <div class="wrap about-grid">
+    <div class="about-photo reveal">
+      <img src="images/photo.png" width="896" height="1119" alt="Henintsoa Jessy en studio">
+      <span class="cap">Henintsoa Jessy — Monteur vidéo, studio 2026</span>
+    </div>
+    <div class="about-txt reveal">
+      <span class="sec-head" style="margin-bottom:0"><span class="tag" style="font-family:var(--mono);font-size:.7rem;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:var(--orange);display:block;margin-bottom:14px">Derrière les images</span></span>
+      <h2>{{apropos_titre}}</h2>
+      <p>{{apropos}}</p>
+      <div class="tl">
+        <div class="tl-item">
+          <span class="time">2021 — PREMIER CUT</span>
+          <h3>Apprentissage autodidacte</h3>
+          <p>Premiers montages, obsession du rythme. Cuts sur beat, J-cut et L-cut devenus des réflexes.</p>
+        </div>
+        <div class="tl-item">
+          <span class="time">2023 — STUDIO</span>
+          <h3>Monteur en agence</h3>
+          <p>Publicités, corporates et clips pour des clients exigeants. Livraison en 48h, dans les délais.</p>
+        </div>
+        <div class="tl-item">
+          <span class="time">2025 — FREELANCE</span>
+          <h3>Indépendant, full creative</h3>
+          <p>Du concept au grade final : étalonnage, motion design et sound design sous le même toit.</p>
+        </div>
+        <div class="tl-item">
+          <span class="time">2026 — AUJOURD'HUI</span>
+          <h3>120+ projets, une signature</h3>
+          <p>Coupes nettes, couleurs chaudes, motion au service de l'émotion.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq"><div class="wrap faq"><h2>{{faq_titre}}</h2>{{faq}}</div></section>
+<section id="contact" class="contact">
+  <div class="wrap contact-grid">
+    <div class="contact-left reveal">
+      <span class="badge2">Contact</span>
+      <h2>{{contact_titre}}</h2>
+      <p>{{contact_texte}}</p>
+      <a class="btn-mail" href="mailto:{{email}}">Écrire un email
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M7 17L17 7M9 7h8v8"/></svg>
+      </a>
+    </div>
+    <form class="contact-form reveal" id="form">
+      <label for="f-nom">Nom</label>
+      <input id="f-nom" type="text" placeholder="Votre nom" required>
+      <label for="f-mail">Email</label>
+      <input id="f-mail" type="email" placeholder="vous@exemple.com" required>
+      <label for="f-type">Type de projet</label>
+      <select id="f-type">
+        <option>Clip ou vidéo musicale</option>
+        <option>Publicité</option>
+        <option>Documentaire</option>
+        <option>Réseaux sociaux</option>
+        <option>Corporate</option>
+        <option>Autre</option>
+      </select>
+      <label for="f-msg">Message</label>
+      <textarea id="f-msg" placeholder="Durée, date de livraison, références..."></textarea>
+      <button class="submit" type="submit">Envoyer le message
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M7 17L17 7M9 7h8v8"/></svg>
+      </button>
+      <p class="ok">Votre messagerie s’ouvre : il reste à cliquer sur Envoyer.</p>
+    </form>
+  </div>
+</section>
+
+</main><footer>© 2026 Henintsoa Jessy — Monté avec rythme, livré avec précision.</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

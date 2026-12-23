@@ -1,0 +1,4 @@
+- Textes, projets, e-mail, FAQ : content/textes.json, puis lancer `python build.py`
+- Structure : src/template.html (index.html est généré, ne pas le modifier)
+- Style : css/style.css ; intro et curseur : css/effets.css ; scripts : js/main.js
+- Avant la mise en ligne : photo dans images/, vrai domaine (textes.json, robots.txt, sitemap.xml), liens vidéo dans "video"
