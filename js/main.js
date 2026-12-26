@@ -33,7 +33,25 @@ if(matchMedia('(pointer:fine) and (prefers-reduced-motion:no-preference)').match
     requestAnimationFrame(loop)})();
 }
 
-/* Vidéos (liens dans textes.json) */
-document.querySelectorAll('[data-video]').forEach(c=>{const go=()=>open(c.dataset.video,'_blank','noopener');c.onclick=go;c.onkeydown=e=>{if(e.key==='Enter')go()}});
+/* Vidéos : modale intégrée (pas de nouvel onglet) */
+(function(){
+  const modal=document.getElementById('vidModal'),frame=document.getElementById('vidFrame'),btn=modal&&modal.querySelector('.vid-close');
+  if(!modal||!frame)return;
+  let last=null;
+  const close=()=>{modal.hidden=true;frame.innerHTML='';document.body.style.overflow='';if(last)last.focus()};
+  const openVideo=id=>{
+    last=document.activeElement;
+    frame.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+encodeURIComponent(id)+'?autoplay=1&rel=0" title="Lecteur vidéo" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>';
+    modal.hidden=false;document.body.style.overflow='hidden';btn.focus();
+  };
+  document.querySelectorAll('[data-video]').forEach(c=>{
+    const go=()=>openVideo(c.dataset.video);
+    c.onclick=go;
+    c.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}};
+  });
+  btn.onclick=close;
+  modal.addEventListener('click',e=>{if(e.target===modal)close()});
+  addEventListener('keydown',e=>{if(e.key==='Escape'&&!modal.hidden)close()});
+})();
 
 /* Formulaire : envoi direct via FormSubmit (message reçu dans la boîte du monteur) */
