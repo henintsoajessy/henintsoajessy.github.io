@@ -188,7 +188,7 @@ footer{border-top:1px solid var(--border);padding:26px 0;text-align:center;color
 
 /* ===== HERO MOBILE — première impression : image d'abord ===== */
 @media(max-width:640px){
-  .wrap{padding:0 18px}
+  .wrap{padding:12px 22px}
   .hero{padding:92px 0 44px;min-height:auto}
   .hero-grid{gap:24px}
   .hero-photo{order:-1}
