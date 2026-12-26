@@ -195,18 +195,17 @@ footer{border-top:1px solid var(--border);padding:26px 0;text-align:center;color
   .hero-photo .frame{border-radius:20px;box-shadow:0 24px 60px -24px rgba(255,90,28,.4)}
   .hero-photo img{height:56vw;min-height:290px;max-height:400px;object-position:center 18%}
   .hero-photo .tag{left:12px;bottom:14px;padding:10px 14px;border-radius:14px}
-  .hero-photo .tag .play{width:34px;height:34px}
-  .hero-photo .tag .play svg{width:12px;height:12px}
-  .hero-photo .tag b{font-size:.78rem}
-  .hero-photo .tag small{font-size:.56rem}
-  .hero-photo .avail{top:14px;right:12px;padding:8px 12px;font-size:.58rem}
+  .hero-photo .avail,.hero-photo .tag{display:none}
+  .hero-sub,.hero-stats,.hero-ctas{display:none}
+  .hero h1 .l{display:none}
+  .hero h1{font-size:clamp(1.9rem,8vw,2.6rem);margin:14px 0 0}
   .badge{font-size:.56rem;letter-spacing:.1em;padding:7px 12px;margin-bottom:18px;white-space:nowrap}
   h1{font-size:clamp(2.4rem,10.5vw,3.2rem);line-height:.95}
   .h1-kw{font-size:.8rem;margin-bottom:10px}
   .hero-sub{font-size:.93rem;margin:18px 0 24px;max-width:none}
   .hero-ctas{flex-direction:column;gap:14px;margin-top:10px}
   .hero-ctas .btn{width:100%;justify-content:center;padding:20px 24px;font-size:.92rem;letter-spacing:.1em}
-  .hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:30px}
+  .hero-stats{display:none}
   .stat{background:rgba(255,255,255,.04);border:1px solid var(--border);border-radius:14px;padding:12px 8px;text-align:center}
   .stat b{font-size:1.5rem}
   .stat small{font-size:.55rem;letter-spacing:.06em}
