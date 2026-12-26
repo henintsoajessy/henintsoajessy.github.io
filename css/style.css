@@ -111,6 +111,11 @@ h1 .out{color:transparent;-webkit-text-stroke:2px var(--cream)}
 .reel .cat{position:absolute;top:16px;left:16px;background:var(--black);color:var(--orange);font-family:var(--mono);font-size:.62rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:6px 12px;border-radius:999px;z-index:2}
 .r-wide{grid-column:span 7}.r-half{grid-column:span 5}.r-third{grid-column:span 4}
 @media(max-width:900px){.r-wide,.r-half,.r-third{grid-column:span 12}}
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin:6px 0 26px}
+.fbtn{background:transparent;border:1px solid var(--border);color:var(--muted);font-family:var(--mono);font-size:.66rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:9px 16px;border-radius:999px;cursor:pointer;transition:color .2s,border-color .2s,background .2s}
+.fbtn:hover{border-color:var(--orange);color:var(--orange)}
+.fbtn.active{background:var(--orange);border-color:var(--orange);color:#000}
+.reel.hide{display:none}
 
 /* ===== SERVICES ===== */
 .svc-sec{background:var(--bg2)}

@@ -14,8 +14,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
-<link rel="stylesheet" href="css/effets.css">
+<link rel="stylesheet" href="css/style.css?v=6">
+<link rel="stylesheet" href="css/effets.css?v=6">
 </head>
 <body>
 <div id="intro" aria-hidden="true"><div class="slate"><i class="stick"></i><div><small>Monteur vidéo</small><b>Henintsoa Jessy</b><span>Scène 01, prise 01</span></div></div></div>
@@ -74,6 +74,14 @@
     <div class="sec-head reveal">
       <div><span class="tag">Travaux sélectionnés</span><h2>{{titre_projets}}</h2></div>
       <a href="#contact" class="link">Voir tous les projets →</a>
+    </div>
+    <div class="filters" aria-label="Filtrer les vidéos">
+      <button class="fbtn active" data-f="all" type="button">Tous</button>
+      <button class="fbtn" data-f="long" type="button">Long</button>
+      <button class="fbtn" data-f="court" type="button">Court</button>
+      <button class="fbtn" data-f="motion" type="button">Motion design</button>
+      <button class="fbtn" data-f="ads" type="button">Ads</button>
+      <button class="fbtn" data-f="ugc" type="button">UGC</button>
     </div>
     <div class="reel-grid">{{projets}}</div>
   </div>
@@ -158,11 +166,11 @@
       <input type="hidden" name="_template" value="table">
       <input type="hidden" name="_next" value="https://henintsoajessy.github.io/#contact">
       <label for="f-nom">Nom</label>
-      <input id="f-nom" type="text" placeholder="Votre nom" required>
+      <input id="f-nom" name="nom" type="text" placeholder="Votre nom" required>
       <label for="f-mail">Email</label>
-      <input id="f-mail" type="email" placeholder="vous@exemple.com" required>
+      <input id="f-mail" name="email" type="email" placeholder="vous@exemple.com" required>
       <label for="f-type">Type de projet</label>
-      <select id="f-type">
+      <select id="f-type" name="type">
         <option>Clip ou vidéo musicale</option>
         <option>Publicité</option>
         <option>Documentaire</option>
@@ -171,17 +179,24 @@
         <option>Autre</option>
       </select>
       <label for="f-msg">Message</label>
-      <textarea id="f-msg" placeholder="Durée, date de livraison, références..."></textarea>
+      <textarea id="f-msg" name="message" placeholder="Durée, date de livraison, références..."></textarea>
       <button class="submit" type="submit">Envoyer le message
         <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M7 17L17 7M9 7h8v8"/></svg>
       </button>
-      <p class="ok">Votre messagerie s’ouvre : il reste à cliquer sur Envoyer.</p>
+      <p class="ok">Merci ! Votre message a bien été envoyé.</p>
     </form>
   </div>
 </section>
 
 </main><footer>© 2026 Henintsoa Jessy — Monté avec rythme, livré avec précision.</footer>
 
-<script src="js/main.js"></script>
+<div class="vid-modal" id="vidModal" role="dialog" aria-modal="true" aria-label="Lecteur vidéo" hidden>
+  <div class="vid-box">
+    <button class="vid-close" type="button" aria-label="Fermer la vidéo">Fermer ✕</button>
+    <div class="vid-frame" id="vidFrame"></div>
+  </div>
+</div>
+
+<script src="js/main.js?v=6"></script>
 </body>
 </html>

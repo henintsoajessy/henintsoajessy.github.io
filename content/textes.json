@@ -29,44 +29,85 @@
   "url": "https://VOTRE-DOMAINE.com/",
   "projets": [
     {
-      "cat": "Clip musical",
-      "titre": "Néon Nights, clip officiel",
-      "infos": "Montage, étalonnage, After Effects",
-      "format": "r-wide",
+      "cat": "Format long",
+      "filtre": "long",
+      "titre": "Épaules 3D sans salle de sport",
+      "infos": "Axon Training · Astuces faceless",
+      "format": "r-third",
       "fond": "t1",
-      "video": ""
+      "video": "T07BocIzbpE"
     },
     {
       "cat": "Publicité",
-      "titre": "Campagne produit 30 s",
-      "infos": "Motion design, couleur",
-      "format": "r-half",
+      "filtre": "ads",
+      "titre": "VSL — Perf Impact",
+      "infos": "BAXTER Ofisialy · Video sales letter",
+      "format": "r-third",
       "fond": "t2",
-      "video": ""
+      "video": "B692t330zKU"
     },
     {
-      "cat": "Documentaire",
-      "titre": "Terres hautes, extrait",
-      "infos": "Récit, sound design",
+      "cat": "Motion design",
+      "filtre": "motion",
+      "titre": "Reel Motion — Motivation",
+      "infos": "BAXTER Ofisialy · Reel motion design",
       "format": "r-third",
-      "fond": "t3",
-      "video": ""
+      "fond": "t5",
+      "video": "KZ60WdVDBNc"
     },
     {
       "cat": "Réseaux sociaux",
-      "titre": "Série verticale",
-      "infos": "12 épisodes, sous-titres",
+      "filtre": "court",
+      "titre": "EVA DOMANI — Reel bijoux",
+      "infos": "BAXTER Ofisialy · Montage bijoux",
       "format": "r-third",
-      "fond": "t4",
-      "video": ""
+      "fond": "t3",
+      "video": "YELA8J6fipI"
     },
     {
-      "cat": "Entreprise",
-      "titre": "Aftermovie Summit 2026",
-      "infos": "Multicaméra, étalonnage",
+      "cat": "Réseaux sociaux",
+      "filtre": "court",
+      "titre": "Micro-trottoir — Dégustation",
+      "infos": "BAXTER Ofisialy · Micro-trottoir",
       "format": "r-third",
-      "fond": "t5",
-      "video": ""
+      "fond": "t4",
+      "video": "40C2pIdbZ9s"
+    },
+    {
+      "cat": "UGC",
+      "filtre": "ugc",
+      "titre": "Reel Instagram — Cheveux",
+      "infos": "BAXTER Ofisialy · UGC cheveux",
+      "format": "r-third",
+      "fond": "t6",
+      "video": "csV3lhTnxQE"
+    },
+    {
+      "cat": "Vidéo youtube",
+      "filtre": "long",
+      "titre": "9 Erreurs Cyclistes Débutants",
+      "infos": "La Science du Cyclisme",
+      "format": "r-third",
+      "fond": "t1",
+      "video": "wn5ddp7u7OU"
+    },
+    {
+      "cat": "Motion design",
+      "filtre": "motion",
+      "titre": "Motion Design ( DFS )",
+      "infos": "BAXTER Ofisialy",
+      "format": "r-third",
+      "fond": "t2",
+      "video": "spYqHkKZIEg"
+    },
+    {
+      "cat": "Clip musical",
+      "filtre": "long",
+      "titre": "Baxter ft Nanou — Manantena",
+      "infos": "Clip officiel 4K · NANOU",
+      "format": "r-third",
+      "fond": "t1",
+      "video": "bqBqaO-5fI4"
     }
   ],
   "faq": [

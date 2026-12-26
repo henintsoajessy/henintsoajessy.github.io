@@ -33,6 +33,19 @@ if(matchMedia('(pointer:fine) and (prefers-reduced-motion:no-preference)').match
     requestAnimationFrame(loop)})();
 }
 
+/* Filtres vidéos : un clic, pas de filtre compliqué */
+(function(){
+  const btns=document.querySelectorAll('.fbtn');
+  if(!btns.length)return;
+  btns.forEach(b=>b.addEventListener('click',()=>{
+    btns.forEach(x=>x.classList.toggle('active',x===b));
+    const f=b.dataset.f;
+    document.querySelectorAll('.reel[data-cat]').forEach(c=>{
+      c.classList.toggle('hide',f!=='all'&&c.dataset.cat!==f);
+    });
+  }));
+})();
+
 /* Vidéos : modale intégrée (pas de nouvel onglet) */
 (function(){
   const modal=document.getElementById('vidModal'),frame=document.getElementById('vidFrame'),btn=modal&&modal.querySelector('.vid-close');

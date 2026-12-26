@@ -4,6 +4,8 @@ Règle : un fichier markdown est créé avant chaque tâche, puis coché quand e
 
 ## Terminé
 
+- [x] **Filtres vidéos + integration 6 liens YT** — cartes sans lien supprimees, 6 nouvelles videos (T07BocIzbpE, B692t330zKU, KZ60WdVDBNc, YELA8J6fipI, 40C2pIdbZ9s, csV3lhTnxQE), boutons de filtre en haut (Tous / Long / Court / Motion design / Ads / UGC), clip Manantena en derniere carte. Commit `e801950`.
+
 - [x] **Vidéo Vélo ajoutée** — carte « 9 Erreurs Cyclistes Débutants » (La Science du Cyclisme, ID `wn5ddp7u7OU`) avec vignette et modale. Cache-busting `?v=5`. Poussé
 - [x] **Vidéo Motion design ajoutée** — carte « Motion Design ( DFS ) » (BAXTER Ofisialy, ID `spYqHkKZIEg`) avec vignette et modale. Cache-busting `?v=4`. Poussé
 - [x] **Mobile hero épuré** — photo + badge « Disponible pour de nouveaux projets » + titre « Monteur vidéo freelance à Madagascar » seulement ; tag Showreel, pill Disponible-Freelance, paragraphe, stats et boutons cachés en mobile. Cache-busting `?v=3`. Poussé
