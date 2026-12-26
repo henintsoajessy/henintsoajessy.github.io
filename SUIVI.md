@@ -4,6 +4,7 @@ Règle : un fichier markdown est créé avant chaque tâche, puis coché quand e
 
 ## Terminé
 
+- [x] **404 au clic sur la carte clip** — cause : ancien `main.js` en cache ouvrait un onglet sur l'ID brut → `henintsoajessy.github.io/bqBqaO-5fI4` → 404. Corrigé par cache-busting `?v=2` sur css et js. Poussé — `ef40330`
 - [x] **Lien clip fonctionnel sur le portfolio** — modale vidéo intégrée + vignette YouTube `bqBqaO-5fI4` (Baxter ft Nanou — Manantena). Lien et vignette vérifiés (HTTP 200). Poussé — `34227bc`
 - [x] Formulaire de contact FormSubmit (champs nommés) — `b41e663`
 - [x] Hero mobile : photo en premier, badge compact, CTA pleine largeur — `84209b2`
