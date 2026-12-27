@@ -29,58 +29,49 @@
   "url": "https://VOTRE-DOMAINE.com/",
   "projets": [
     {
-      "cat": "Format long",
+      "cat": "Publicité",
+      "filtre": "ads",
+      "titre": "VSL — Perf Impact",
+      "infos": "Video sales letter",
+      "format": "r-third",
+      "fond": "t2",
+      "video": "B692t330zKU"
+    },
+    {
+      "cat": "Publicité",
+      "filtre": "ads",
+      "titre": "Ads Facebook — TERRAIA",
+      "infos": "Publicité Facebook",
+      "format": "r-third",
+      "fond": "t3",
+      "video": "-IbBEc14zR0"
+    },
+    {
+      "cat": "Publicité",
+      "filtre": "ads",
+      "titre": "ADS — Honaka Cosmetics",
+      "infos": "Publicité cosmétiques",
+      "format": "r-third",
+      "fond": "t4",
+      "video": "o6mHZ4lVugk"
+    },
+    {
+      "cat": "Publicité",
+      "filtre": "ads",
+      "titre": "VSL — Diane AI",
+      "infos": "Video sales letter · Le Multipreneur",
+      "format": "r-third",
+      "fond": "t5",
+      "video": "QzkIkCzcuxE"
+    },
+    {
+      "cat": "Faceless Youtube",
       "filtre": "long",
       "titre": "Épaules 3D sans salle de sport",
       "infos": "Axon Training · Astuces faceless",
       "format": "r-third",
       "fond": "t1",
       "video": "T07BocIzbpE"
-    },
-    {
-      "cat": "Publicité",
-      "filtre": "ads",
-      "titre": "VSL — Perf Impact",
-      "infos": "BAXTER Ofisialy · Video sales letter",
-      "format": "r-third",
-      "fond": "t2",
-      "video": "B692t330zKU"
-    },
-    {
-      "cat": "Motion design",
-      "filtre": "motion",
-      "titre": "Reel Motion — Motivation",
-      "infos": "BAXTER Ofisialy · Reel motion design",
-      "format": "r-third",
-      "fond": "t5",
-      "video": "KZ60WdVDBNc"
-    },
-    {
-      "cat": "Réseaux sociaux",
-      "filtre": "court",
-      "titre": "EVA DOMANI — Reel bijoux",
-      "infos": "BAXTER Ofisialy · Montage bijoux",
-      "format": "r-third",
-      "fond": "t3",
-      "video": "YELA8J6fipI"
-    },
-    {
-      "cat": "Réseaux sociaux",
-      "filtre": "court",
-      "titre": "Micro-trottoir — Dégustation",
-      "infos": "BAXTER Ofisialy · Micro-trottoir",
-      "format": "r-third",
-      "fond": "t4",
-      "video": "40C2pIdbZ9s"
-    },
-    {
-      "cat": "UGC",
-      "filtre": "ugc",
-      "titre": "Reel Instagram — Cheveux",
-      "infos": "BAXTER Ofisialy · UGC cheveux",
-      "format": "r-third",
-      "fond": "t6",
-      "video": "csV3lhTnxQE"
     },
     {
       "cat": "Vidéo youtube",
@@ -94,11 +85,65 @@
     {
       "cat": "Motion design",
       "filtre": "motion",
+      "titre": "Reel Motion — Motivation",
+      "infos": "Reel motion design",
+      "format": "r-third",
+      "fond": "t5",
+      "video": "KZ60WdVDBNc"
+    },
+    {
+      "cat": "Motion design",
+      "filtre": "motion",
+      "titre": "Motion design — Location voiture",
+      "infos": "Motion design 3D",
+      "format": "r-third",
+      "fond": "t6",
+      "video": "qQZbYoGb9WM"
+    },
+    {
+      "cat": "Motion design",
+      "filtre": "motion",
       "titre": "Motion Design ( DFS )",
-      "infos": "BAXTER Ofisialy",
+      "infos": "Motion design CTA",
       "format": "r-third",
       "fond": "t2",
       "video": "spYqHkKZIEg"
+    },
+    {
+      "cat": "Réseaux sociaux",
+      "filtre": "court",
+      "titre": "EVA DOMANI — Reel bijoux",
+      "infos": "Montage bijoux",
+      "format": "r-third",
+      "fond": "t3",
+      "video": "YELA8J6fipI"
+    },
+    {
+      "cat": "Réseaux sociaux",
+      "filtre": "court",
+      "titre": "Micro-trottoir — Dégustation",
+      "infos": "Micro-trottoir",
+      "format": "r-third",
+      "fond": "t4",
+      "video": "40C2pIdbZ9s"
+    },
+    {
+      "cat": "Réseaux sociaux",
+      "filtre": "court",
+      "titre": "Reel — SoShiny nettoyage",
+      "infos": "Reel service de nettoyage",
+      "format": "r-third",
+      "fond": "t2",
+      "video": "eJgBIElUomc"
+    },
+    {
+      "cat": "Réseaux sociaux",
+      "filtre": "court",
+      "titre": "Reel Instagram — Cheveux",
+      "infos": "Reel Instagram · Cheveux",
+      "format": "r-third",
+      "fond": "t6",
+      "video": "csV3lhTnxQE"
     },
     {
       "cat": "Clip musical",

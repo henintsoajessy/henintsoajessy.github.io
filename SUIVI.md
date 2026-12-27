@@ -4,6 +4,8 @@ Règle : un fichier markdown est créé avant chaque tâche, puis coché quand e
 
 ## Terminé
 
+- [ ] **5 nouveaux liens + regroupement par categorie** — cartes ajoutees : Ads Facebook TERRAIA (`-IbBEc14zR0`), ADS Honaka Cosmetics (`o6mHZ4lVugk`), Reel SoShiny (`eJgBIElUomc`), Motion design Location Voiture (`qQZbYoGb9WM`), VSL Diane AI (`QzkIkCzcuxE`). Grille regroupee par categorie (Ads → Long → Motion → Reseaux sociaux → Clip), « BAXTER Ofisialy » supprime de tous les infos, badge Axon → « Faceless Youtube » (filtre long conserve), carte Cheveux reclassee Reel Instagram (resaux sociaux), DFS → « Motion design CTA ».
+
 - [x] **Filtres vidéos + integration 6 liens YT** — cartes sans lien supprimees, 6 nouvelles videos (T07BocIzbpE, B692t330zKU, KZ60WdVDBNc, YELA8J6fipI, 40C2pIdbZ9s, csV3lhTnxQE), boutons de filtre en haut (Tous / Long / Court / Motion design / Ads / UGC), clip Manantena en derniere carte. Commit `e801950`.
 
 - [x] **Vidéo Vélo ajoutée** — carte « 9 Erreurs Cyclistes Débutants » (La Science du Cyclisme, ID `wn5ddp7u7OU`) avec vignette et modale. Cache-busting `?v=5`. Poussé
