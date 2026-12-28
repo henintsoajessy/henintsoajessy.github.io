@@ -16,9 +16,9 @@
 .has-cur .cur,.has-cur .cur-ring{display:grid;place-items:center;position:fixed;left:0;top:0;z-index:9999;pointer-events:none;border-radius:50%}
 .cur{width:8px;height:8px;margin:-4px;background:var(--orange)}
 .cur-ring{width:38px;height:38px;margin:-19px;border:1px solid rgba(245,241,234,.55);font:600 11px var(--body);color:#0A0605;transition:width .25s,height .25s,margin .25s,background .25s,opacity .2s}
-.cur-ring.hover{width:58px;height:58px;margin:-29px;border-color:var(--orange);background:rgba(255,200,46,.12)}
+.cur-ring.hover{width:58px;height:58px;margin:-29px;border-color:var(--orange);background:rgba(255,90,28,.12)}
 .cur-ring.play{width:78px;height:78px;margin:-39px;background:var(--orange);border-color:var(--orange)}
 .cur-ring.play::after{content:'Lecture'}
-.cur-ring.down{box-shadow:0 0 0 8px rgba(255,200,46,.25)}
+.cur-ring.down{box-shadow:0 0 0 8px rgba(255,90,28,.25)}
 .cur-ring.off{opacity:0}
 @media(prefers-reduced-motion:reduce){#intro{display:none!important}}
