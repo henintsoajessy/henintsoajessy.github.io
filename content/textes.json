@@ -30,7 +30,7 @@
   "projets": [
     {
       "cat": "Vidéo youtube",
-      "filtre": "",
+      "filtre": "long youtube",
       "titre": "9 Erreurs Cyclistes Débutants",
       "infos": "La Science du Cyclisme",
       "format": "r-third",
@@ -47,6 +47,15 @@
       "video": "B692t330zKU"
     },
     {
+      "cat": "Faceless Youtube",
+      "filtre": "long faceless youtube",
+      "titre": "Épaules 3D sans salle de sport",
+      "infos": "Axon Training · Astuces faceless",
+      "format": "r-third",
+      "fond": "t1",
+      "video": "T07BocIzbpE"
+    },
+    {
       "cat": "VSL",
       "filtre": "long vsl",
       "titre": "VSL — Diane AI",
@@ -54,15 +63,6 @@
       "format": "r-third",
       "fond": "t5",
       "video": "QzkIkCzcuxE"
-    },
-    {
-      "cat": "Faceless Youtube",
-      "filtre": "faceless",
-      "titre": "Épaules 3D sans salle de sport",
-      "infos": "Axon Training · Astuces faceless",
-      "format": "r-third",
-      "fond": "t1",
-      "video": "T07BocIzbpE"
     },
     {
       "cat": "Publicité",
@@ -93,7 +93,7 @@
     },
     {
       "cat": "Spot Publicitaire",
-      "filtre": "spot",
+      "filtre": "spot motion",
       "titre": "Motion Design ( DFS )",
       "infos": "Motion design CTA",
       "format": "r-third",
@@ -102,7 +102,7 @@
     },
     {
       "cat": "Spot Publicitaire",
-      "filtre": "spot",
+      "filtre": "spot motion",
       "titre": "Motion design — Location voiture",
       "infos": "Motion design 3D",
       "format": "r-third",
@@ -111,7 +111,7 @@
     },
     {
       "cat": "Réseaux sociaux",
-      "filtre": "court",
+      "filtre": "court social",
       "titre": "EVA DOMANI — Reel bijoux",
       "infos": "Montage bijoux",
       "format": "r-third",
@@ -120,7 +120,7 @@
     },
     {
       "cat": "Réseaux sociaux",
-      "filtre": "court",
+      "filtre": "court social",
       "titre": "Micro-trottoir — Dégustation",
       "infos": "Micro-trottoir",
       "format": "r-third",
@@ -129,7 +129,7 @@
     },
     {
       "cat": "Réseaux sociaux",
-      "filtre": "court",
+      "filtre": "court social",
       "titre": "Reel — SoShiny nettoyage",
       "infos": "Reel service de nettoyage",
       "format": "r-third",
@@ -138,7 +138,7 @@
     },
     {
       "cat": "Réseaux sociaux",
-      "filtre": "court",
+      "filtre": "court social",
       "titre": "Reel Instagram — Cheveux",
       "infos": "Reel Instagram · Cheveux",
       "format": "r-third",
