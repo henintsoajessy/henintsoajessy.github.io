@@ -4,7 +4,7 @@ Règle : un fichier markdown est créé avant chaque tâche, puis coché quand e
 
 ## Terminé
 
-- [ ] **CV replica editable + PDF** — `CV/cv-editable.html` (memme design que le CV original : sidebar sombre, photo ronde, timeline jaune, jaunes competences) + `CV/(NIRINA HENINTSOA JESSY)-replica.pdf` exporte via Edge headless. Re-export : `msedge --headless --disable-gpu --no-pdf-header-footer --print-to-pdf="CV.pdf" "file:///.../cv-editable.html"`. Contenu modifiable directement dans le HTML.
+- [x] **CV replica editable + PDF** — `CV/cv-editable.html` (memme design que le CV original : sidebar sombre, photo ronde, timeline jaune, jaunes competences) + `CV/(NIRINA HENINTSOA JESSY)-replica.pdf` exporte via Edge headless. Re-export : `msedge --headless --disable-gpu --no-pdf-header-footer --print-to-pdf="CV.pdf" "file:///.../cv-editable.html"`. Contenu modifiable directement dans le HTML. Commit `64be537`.
 
 - [x] **Frise « Derriere les images » recalée sur le CV** — dates/titres/descriptions : 2015 PREMIER DESIGN (Graphiste Formabilis, Instagram) → 2023 IT UNIVERSITY (licence graphisme & design web, « je bosse a l'IT University » : UI/UX, identites visuelles, sites responsives) → 2025 FREELANCE (monteur video freelance depuis aout 2025, la science du cyclisme + pubs + clips) → 2026 AUJOURD'HUI (garde). Pas de bac. Source : CV/(NIRINA HENINTSOA JESSY).pdf. Commit `cc366ee`, verifie en live.
 
