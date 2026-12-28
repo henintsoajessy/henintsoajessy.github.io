@@ -29,6 +29,15 @@
   "url": "https://VOTRE-DOMAINE.com/",
   "projets": [
     {
+      "cat": "Vidéo youtube",
+      "filtre": "",
+      "titre": "9 Erreurs Cyclistes Débutants",
+      "infos": "La Science du Cyclisme",
+      "format": "r-third",
+      "fond": "t1",
+      "video": "wn5ddp7u7OU"
+    },
+    {
       "cat": "VSL",
       "filtre": "long vsl",
       "titre": "VSL — Perf Impact",
@@ -36,6 +45,24 @@
       "format": "r-third",
       "fond": "t2",
       "video": "B692t330zKU"
+    },
+    {
+      "cat": "VSL",
+      "filtre": "long vsl",
+      "titre": "VSL — Diane AI",
+      "infos": "Video sales letter · Le Multipreneur",
+      "format": "r-third",
+      "fond": "t5",
+      "video": "QzkIkCzcuxE"
+    },
+    {
+      "cat": "Faceless Youtube",
+      "filtre": "faceless",
+      "titre": "Épaules 3D sans salle de sport",
+      "infos": "Axon Training · Astuces faceless",
+      "format": "r-third",
+      "fond": "t1",
+      "video": "T07BocIzbpE"
     },
     {
       "cat": "Publicité",
@@ -56,33 +83,6 @@
       "video": "o6mHZ4lVugk"
     },
     {
-      "cat": "VSL",
-      "filtre": "long vsl",
-      "titre": "VSL — Diane AI",
-      "infos": "Video sales letter · Le Multipreneur",
-      "format": "r-third",
-      "fond": "t5",
-      "video": "QzkIkCzcuxE"
-    },
-    {
-      "cat": "Faceless Youtube",
-      "filtre": "long",
-      "titre": "Épaules 3D sans salle de sport",
-      "infos": "Axon Training · Astuces faceless",
-      "format": "r-third",
-      "fond": "t1",
-      "video": "T07BocIzbpE"
-    },
-    {
-      "cat": "Vidéo youtube",
-      "filtre": "long",
-      "titre": "9 Erreurs Cyclistes Débutants",
-      "infos": "La Science du Cyclisme",
-      "format": "r-third",
-      "fond": "t1",
-      "video": "wn5ddp7u7OU"
-    },
-    {
       "cat": "Motion design",
       "filtre": "court motion",
       "titre": "Reel Motion — Motivation",
@@ -92,8 +92,8 @@
       "video": "KZ60WdVDBNc"
     },
     {
-      "cat": "Motion design",
-      "filtre": "long motion",
+      "cat": "Spot Publicitaire",
+      "filtre": "spot",
       "titre": "Motion Design ( DFS )",
       "infos": "Motion design CTA",
       "format": "r-third",
@@ -101,8 +101,8 @@
       "video": "spYqHkKZIEg"
     },
     {
-      "cat": "Motion design",
-      "filtre": "long motion",
+      "cat": "Spot Publicitaire",
+      "filtre": "spot",
       "titre": "Motion design — Location voiture",
       "infos": "Motion design 3D",
       "format": "r-third",
@@ -147,7 +147,7 @@
     },
     {
       "cat": "Clip musical",
-      "filtre": "long",
+      "filtre": "clip",
       "titre": "Baxter ft Nanou — Manantena",
       "infos": "Clip officiel 4K · NANOU",
       "format": "r-third",
