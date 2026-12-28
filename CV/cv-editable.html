@@ -8,70 +8,68 @@
   msedge --headless --disable-gpu --no-pdf-header-footer --print-to-pdf="CV.pdf" --no-pdf-header-footer "cv-editable.html"
 -->
 <style>
+  @import url('https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap');
   @page { size: A4; margin: 0; }
   * { margin: 0; padding: 0; box-sizing: border-box; }
   html, body { width: 210mm; height: 297mm; }
-  body { font-family: Arial, Helvetica, sans-serif; display: flex; color: #333; background: #fff; }
+  body { font-family: 'Inter', Arial, Helvetica, sans-serif; display: flex; color: #0b0b0e; background: #f3efe6; }
 
-  /* ===== SIDEBAR (colonne sombre) ===== */
-  .side { width: 38%; background: #2B2B2B; color: #fff; padding: 14mm 7mm 9mm 13mm; position: relative; }
-  /* ligne claire verticale, bord gauche de la sidebar, pleine hauteur */
-  .side::before { content: ""; position: absolute; left: 6mm; top: 0; bottom: 0; width: .5mm; background: #bbb; }
+  /* ===== SIDEBAR (noir du site) ===== */
+  .side { width: 38%; background: #0b0b0e; color: #f3efe6; padding: 14mm 7mm 9mm 13mm; position: relative; }
+  .side::before { content: ""; position: absolute; left: 6mm; top: 0; bottom: 0; width: .5mm; background: #3a3a40; }
 
-  .photo { width: 46mm; height: 46mm; margin: 0 auto 9mm; border-radius: 50%; border: 1.8mm solid #fff; overflow: hidden; position: relative; z-index: 1; }
+  .photo { width: 46mm; height: 46mm; margin: 0 auto 9mm; border-radius: 50%; border: 1.8mm solid #f3efe6; overflow: hidden; position: relative; z-index: 1; }
   .photo img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; }
 
   .side section { position: relative; padding-left: 8mm; margin-bottom: 7mm; }
-  /* rectangle jaune arrondi sur la ligne grise, en tête de chaque section */
-  .side section::before { content: ""; position: absolute; left: -7.65mm; top: .5mm; width: 1.8mm; height: 8mm; border-radius: 1mm; background: #F5B800; }
-  .side h2 { font-size: 12pt; font-weight: bold; text-transform: uppercase; letter-spacing: .05em; display: flex; align-items: center; gap: 3mm; margin-bottom: 4.5mm; }
-  .side h2 svg { width: 5.5mm; height: 5.5mm; fill: #fff; flex: none; }
+  .side section::before { content: ""; position: absolute; left: -7.65mm; top: .5mm; width: 1.8mm; height: 8mm; border-radius: 1mm; background: #FF5A1C; }
+  .side h2 { font-family: 'Anton', Impact, sans-serif; font-size: 12.5pt; font-weight: 400; text-transform: uppercase; letter-spacing: .06em; color: #f3efe6; display: flex; align-items: center; gap: 3mm; margin-bottom: 4.5mm; }
+  .side h2 svg { width: 5.5mm; height: 5.5mm; fill: #FF5A1C; flex: none; }
 
   .side .row, .side .ref, .side .edu { position: relative; }
-  /* petit point jaune, centre exactement sur la ligne verticale */
-  .side .row::before, .side .ref::before, .side .edu::before { content: ""; position: absolute; left: -15.65mm; top: 1.3mm; width: 1.8mm; height: 1.8mm; border-radius: 50%; background: #F5B800; }
+  .side .row::before, .side .ref::before, .side .edu::before { content: ""; position: absolute; left: -15.65mm; top: 1.3mm; width: 1.8mm; height: 1.8mm; border-radius: 50%; background: #FF5A1C; }
 
-  .side .row { display: flex; align-items: flex-start; gap: 2.5mm; margin-bottom: 3mm; font-size: 8.8pt; color: #ddd; line-height: 1.4; word-break: break-all; }
-  .side .row svg { width: 3.8mm; height: 3.8mm; fill: #F5B800; flex: none; margin-top: .3mm; }
-  .side .ref { margin-bottom: 4mm; font-size: 8.8pt; color: #ccc; line-height: 1.45; }
-  .side .ref b { color: #fff; font-size: 9.5pt; display: block; }
-  .side .ref i { color: #aaa; }
-  .side .ref span { color: #ddd; word-break: break-all; }
-  .side .edu { margin-bottom: 4mm; font-size: 8.8pt; color: #ccc; line-height: 1.45; }
-  .side .edu b { color: #fff; font-size: 9.5pt; display: block; }
-  .dash { border: none; border-top: .4mm dashed #888; margin: 2mm 0 6mm 8mm; }
+  .side .row { display: flex; align-items: flex-start; gap: 2.5mm; margin-bottom: 3mm; font-size: 8.8pt; color: #cfc9bd; line-height: 1.4; word-break: break-all; }
+  .side .row svg { width: 3.8mm; height: 3.8mm; fill: #FF5A1C; flex: none; margin-top: .3mm; }
+  .side .ref { margin-bottom: 4mm; font-size: 8.8pt; color: #cfc9bd; line-height: 1.45; }
+  .side .ref b { color: #f3efe6; font-size: 9.5pt; display: block; }
+  .side .ref i { color: #8a857c; }
+  .side .ref span { color: #cfc9bd; word-break: normal; overflow-wrap: anywhere; }
+  .side .edu { margin-bottom: 4mm; font-size: 8.8pt; color: #cfc9bd; line-height: 1.45; }
+  .side .edu b { color: #f3efe6; font-size: 9.5pt; display: block; }
+  .side .edu span { display: block; text-align: right; margin-top: .5mm; }
+  .dash { border: none; border-top: .4mm dashed #3a3a40; margin: 2mm 0 6mm 8mm; }
 
-  /* ===== COLONNE DROITE ===== */
-  .main { width: 62%; background: #fff; position: relative; padding-bottom: 9mm; }
-  /* BARRE NOIRE : spine verticale pleine hauteur, dans la colonne blanche */
-  .main::before { content: ""; position: absolute; left: 13mm; top: 0; bottom: 0; width: .9mm; background: #000; }
+  /* ===== COLONNE DROITE (off-white du site) ===== */
+  .main { width: 62%; background: #f3efe6; position: relative; padding-bottom: 9mm; }
+  .main::before { content: ""; position: absolute; left: 13mm; top: 0; bottom: 0; width: .9mm; background: #0b0b0e; }
 
-  .band { background: #ECECEC; padding: 9mm 8mm 8mm 24mm; }
-  .band h1 { font-size: 22pt; font-weight: 800; color: #111; letter-spacing: .01em; }
-  .band h1 span { color: #F5B800; }
-  .band p { margin-top: 2.5mm; font-size: 9.5pt; color: #777; text-transform: uppercase; letter-spacing: .35em; }
+  .band { background: #26262c; padding: 9mm 8mm 8mm 24mm; position: relative; z-index: 2; }
+  .band h1 { font-family: 'Anton', Impact, sans-serif; font-size: 23pt; font-weight: 400; color: #f3efe6; letter-spacing: .02em; text-transform: uppercase; }
+  .band h1 span { color: #FF5A1C; }
+  .band h1 em { font-style: normal; color: #ff3b30; }
+  .band p { margin-top: 2.5mm; font-size: 9pt; color: #8a857c; text-transform: uppercase; letter-spacing: .35em; }
 
   .main section { padding: 7mm 9mm 0 24mm; position: relative; }
-  /* rectangle jaune arrondi posé sur la barre noire, en tête de chaque section */
-  .main section::before { content: ""; position: absolute; left: 12.1mm; top: 8mm; width: 2.6mm; height: 8mm; border-radius: 1.2mm; background: #F5B800; }
-  .main h2 { font-size: 12.5pt; font-weight: bold; text-transform: uppercase; color: #222; display: flex; align-items: center; gap: 3mm; margin-bottom: 4mm; }
-  .main h2 svg { width: 5.5mm; height: 5.5mm; fill: #F5B800; flex: none; }
-  .main .about { font-size: 9pt; color: #555; line-height: 1.6; text-align: justify; }
+  .main section::before { content: ""; position: absolute; left: 12.1mm; top: 8mm; width: 2.6mm; height: 8mm; border-radius: 1.2mm; background: #FF5A1C; }
+  .main h2 { font-family: 'Anton', Impact, sans-serif; font-size: 13pt; font-weight: 400; text-transform: uppercase; letter-spacing: .05em; color: #0b0b0e; display: flex; align-items: center; gap: 3mm; margin-bottom: 4mm; }
+  .main h2 svg { width: 5.5mm; height: 5.5mm; fill: #FF5A1C; flex: none; }
+  .main .about { font-size: 9pt; color: #4a463f; line-height: 1.6; text-align: justify; }
 
   .exp { margin-bottom: 5.5mm; position: relative; }
-  .exp::before { content: ""; position: absolute; left: -11.4mm; top: 1.2mm; width: 1.8mm; height: 1.8mm; border-radius: 50%; background: #F5B800; }
+  .exp::before { content: ""; position: absolute; left: -11.4mm; top: 1.2mm; width: 1.8mm; height: 1.8mm; border-radius: 50%; background: #FF5A1C; }
   .exp .top { display: flex; justify-content: space-between; align-items: baseline; gap: 3mm; }
-  .exp .top b { font-size: 10pt; color: #111; text-transform: uppercase; }
-  .exp .top span { font-size: 8.5pt; color: #666; white-space: nowrap; }
-  .exp i { display: block; font-size: 9pt; color: #777; margin: 1mm 0 1.5mm; }
-  .exp p { font-size: 8.8pt; color: #555; line-height: 1.55; text-align: justify; }
+  .exp .top b { font-size: 10pt; font-weight: 800; color: #0b0b0e; text-transform: uppercase; }
+  .exp .top span { font-family: 'Space Mono', monospace; font-size: 8pt; color: #6b6659; white-space: nowrap; }
+  .exp i { display: block; font-size: 9pt; color: #6b6659; margin: 1mm 0 1.5mm; }
+  .exp p { font-size: 8.8pt; color: #4a463f; line-height: 1.55; text-align: justify; }
 
   .skills { display: flex; gap: 10mm; }
   .skills ul { list-style: none; flex: 1; }
   .skills li { margin-bottom: 4mm; }
-  .skills li b { display: block; font-size: 8.8pt; color: #333; margin-bottom: 1.4mm; }
-  .gauge { height: 2.4mm; border-radius: 1.2mm; background: #DDD; overflow: hidden; }
-  .gauge i { display: block; height: 100%; border-radius: 1.2mm; background: #F5B800; }
+  .skills li b { display: block; font-size: 8.8pt; font-weight: 700; color: #0b0b0e; margin-bottom: 1.4mm; }
+  .gauge { height: 2.4mm; border-radius: 1.2mm; background: #d8d2c6; overflow: hidden; }
+  .gauge i { display: block; height: 100%; border-radius: 1.2mm; background: #FF5A1C; }
 </style>
 </head>
 <body>
@@ -85,7 +83,7 @@
     <div class="row"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.2 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .6 3.6 1 1 0 0 1-.3 1z"/></svg>038 76 943 76</div>
     <div class="row"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.2 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .6 3.6 1 1 0 0 1-.3 1z"/></svg>037 92 168 10</div>
     <div class="row"><svg viewBox="0 0 24 24"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zm8 7L4 6v12h16V6z"/></svg>henintsoajessy123@gmail.com</div>
-    <div class="row"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 1 7 7c0 5-7 13-7 13S5 14 5 9a7 7 0 0 1 7-7zm0 9.5A2.5 2.5 0 1 0 9.5 9 2.5 2.5 0 0 0 12 11.5z"/></svg>IVB 1054 ANDOHARANOFOTSY</div>
+    <div class="row" style="margin-left:-4mm;font-size:8.2pt;word-break:normal;white-space:nowrap"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 1 7 7c0 5-7 13-7 13S5 14 5 9a7 7 0 0 1 7-7zm0 9.5A2.5 2.5 0 1 0 9.5 9 2.5 2.5 0 0 0 12 11.5z"/></svg>IVB 1054 ANDOHARANOFOTSY</div>
   </section>
 
   <hr class="dash">
@@ -101,14 +99,14 @@
   <section>
     <h2><svg viewBox="0 0 24 24"><path d="M12 3 1 9l11 6 9-4.9V17h2V9zm-7 11.2V19l7 3.8 7-3.8v-4.8L12 18z"/></svg>Education</h2>
     <div class="edu"><b>LYCÉE ANDOHARANOFOTSY</b>BACCALAURÉAT (BACC)<br>2020 - 2022</div>
-    <div class="edu"><b>IT UNIVERSITY</b>EN COURS DE LICENCE<br>2023 - 2025</div>
+    <div class="edu"><b>IT UNIVERSITY</b>LICENCE GRAPHISME &amp; DESIGN WEB<span>2023 – 2025</span></div>
   </section>
 </aside>
 
 <!-- ================= CONTENU ================= -->
 <main class="main">
   <header class="band">
-    <h1>NIRINA HENINTSOA <span>JESSY</span></h1>
+    <h1>NIRINA HENINTSOA <span>JESSY</span><em>.</em></h1>
     <p>Graphiste &amp; Designer Web</p>
   </header>
 
@@ -120,7 +118,7 @@
   <section>
     <h2><svg viewBox="0 0 24 24"><path d="M10 2h4a2 2 0 0 1 2 2v2h4a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4V4a2 2 0 0 1 2-2zm0 4h4V4h-4z"/></svg>Expérience professionnelle</h2>
     <div class="exp">
-      <div class="top"><b>Monteur vidéo freelance</b><span>2025 - ( Août - Présent )</span></div>
+      <div class="top"><b>Monteur vidéo freelance</b><span>2022 - 2026</span></div>
       <i>la science de cyclisme</i>
       <p>Montage vidéo pour une chaîne YouTube spécialisée dans la science du cyclisme et création de publicités, avec production de contenus visuels professionnels et optimisation de la qualité narrative et visuelle.</p>
     </div>
@@ -140,14 +138,14 @@
     <h2><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 10 10h-10zm2-2v8h8a10 10 0 0 0-8-8z"/></svg>Compétences</h2>
     <div class="skills">
       <ul>
-        <li><b>Adobe Photoshop</b><div class="gauge"><i style="width:90%"></i></div></li>
-        <li><b>Adobe Premiere Pro</b><div class="gauge"><i style="width:85%"></i></div></li>
-        <li><b>Adobe Illustrator</b><div class="gauge"><i style="width:80%"></i></div></li>
+        <li><b>Adobe Premiere Pro</b><div class="gauge"><i style="width:92%"></i></div></li>
+        <li><b>Adobe After Effects</b><div class="gauge"><i style="width:82%"></i></div></li>
+        <li><b>DaVinci Resolve</b><div class="gauge"><i style="width:78%"></i></div></li>
       </ul>
       <ul>
-        <li><b>JavaScript</b><div class="gauge"><i style="width:60%"></i></div></li>
-        <li><b>Figma</b><div class="gauge"><i style="width:75%"></i></div></li>
-        <li><b>UI / UX Design</b><div class="gauge"><i style="width:70%"></i></div></li>
+        <li><b>Adobe Photoshop</b><div class="gauge"><i style="width:90%"></i></div></li>
+        <li><b>Adobe Illustrator</b><div class="gauge"><i style="width:80%"></i></div></li>
+        <li><b>UI / UX Design</b><div class="gauge"><i style="width:75%"></i></div></li>
       </ul>
     </div>
   </section>

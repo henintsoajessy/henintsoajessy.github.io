@@ -67,4 +67,27 @@ if(matchMedia('(pointer:fine) and (prefers-reduced-motion:no-preference)').match
   addEventListener('keydown',e=>{if(e.key==='Escape'&&!modal.hidden)close()});
 })();
 
-/* Formulaire : envoi direct via FormSubmit (message reçu dans la boîte du monteur) */
+/* Formulaire : envoi AJAX FormSubmit (pas de reload, pop-up de confirmation) */
+(function(){
+  const form=document.getElementById('form');if(!form)return;
+  const btn=form.querySelector('.submit'),popup=document.getElementById('sendPopup');
+  const title=popup.querySelector('#sendTitle'),text=popup.querySelector('#sendText'),close=popup.querySelector('.send-close');
+  const show=(ok,msg)=>{title.textContent=ok?'Message envoyé !':'Oups…';text.textContent=msg;popup.hidden=false;close.focus()};
+  close.onclick=()=>popup.hidden=true;
+  popup.addEventListener('click',e=>{if(e.target===popup)popup.hidden=true});
+  addEventListener('keydown',e=>{if(e.key==='Escape'&&!popup.hidden)popup.hidden=true});
+  form.addEventListener('submit',async e=>{
+    e.preventDefault();
+    const old=btn.innerHTML;
+    btn.disabled=true;btn.innerHTML='Envoi en cours…';
+    try{
+      const r=await fetch(form.action,{method:'POST',body:new FormData(form),headers:{'Accept':'application/json'}});
+      if(!r.ok)throw new Error('http');
+      form.reset();
+      show(true,'Merci ! Votre message a bien été envoyé. Je te réponds très vite.');
+    }catch(_){
+      show(false,"L'envoi a échoué. Réessaie, ou écris-moi directement par email.");
+    }
+    btn.disabled=false;btn.innerHTML=old;
+  });
+})();

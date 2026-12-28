@@ -1,6 +1,6 @@
 :root{
   --bg:#140D08; --bg2:#1A0F0A; --black:#0A0605;
-  --orange:#FF5A1C; --orange2:#FF7A3C; --red:#C8320A; --ember:#8B1A0A;
+  --orange:#FFC82E; --orange2:#FFD65A; --red:#C8320A; --ember:#8B1A0A;
   --cream:#F5F1EA; --cream2:#FAF6EF; --ink:#111111;
   --fg:#FFFFFF; --muted:#9CA3AF; --dim:#6B7280;
   --border:rgba(255,255,255,.09);
@@ -33,11 +33,11 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(20,13,8,.82)
 
 /* ===== HERO ===== */
 .hero{min-height:100vh;display:flex;align-items:center;padding:130px 0 70px;background:
-  radial-gradient(ellipse 70% 60% at 85% 15%,rgba(255,90,28,.22),transparent 60%),
+  radial-gradient(ellipse 70% 60% at 85% 15%,rgba(255,200,46,.22),transparent 60%),
   radial-gradient(ellipse 55% 50% at 10% 90%,rgba(200,50,10,.16),transparent 60%),var(--bg)}
 .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
 @media(max-width:960px){.hero-grid{grid-template-columns:1fr}}
-.badge{display:inline-flex;align-items:center;gap:10px;font-family:var(--mono);font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--orange);border:1px solid rgba(255,90,28,.45);background:rgba(255,90,28,.08);padding:9px 16px;border-radius:999px;margin-bottom:30px}
+.badge{display:inline-flex;align-items:center;gap:10px;font-family:var(--mono);font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--orange);border:1px solid rgba(255,200,46,.45);background:rgba(255,200,46,.08);padding:9px 16px;border-radius:999px;margin-bottom:30px}
 .badge::before{content:'';width:8px;height:8px;background:var(--orange);border-radius:50%;animation:pulse 2s infinite}
 @keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
 h1{font-family:var(--display);font-weight:400;font-size:clamp(3.4rem,8.5vw,7rem);line-height:.92;text-transform:uppercase;letter-spacing:.01em}
@@ -62,7 +62,7 @@ h1 .out{color:transparent;-webkit-text-stroke:2px var(--cream)}
 .stat small{color:var(--dim);font-family:var(--mono);font-size:.68rem;letter-spacing:.12em;text-transform:uppercase}
 @media(max-width:640px){.hero-stats{gap:24px;flex-wrap:wrap}}
 .hero-photo{position:relative;animation:fadeup .9s .3s both}
-.hero-photo .frame{border-radius:var(--r);overflow:hidden;border:1px solid rgba(255,90,28,.35);box-shadow:0 40px 90px -30px rgba(255,90,28,.35);position:relative}
+.hero-photo .frame{border-radius:var(--r);overflow:hidden;border:1px solid rgba(255,200,46,.35);box-shadow:0 40px 90px -30px rgba(255,200,46,.35);position:relative}
 .hero-photo img{width:100%;height:640px;object-fit:cover;object-position:top center}
 .hero-photo .tag{position:absolute;left:-18px;bottom:34px;background:var(--cream);color:var(--ink);border-radius:16px;padding:14px 18px;display:flex;align-items:center;gap:12px;box-shadow:0 20px 50px -15px rgba(0,0,0,.5)}
 .hero-photo .tag .play{width:40px;height:40px;border-radius:50%;background:var(--orange);display:flex;align-items:center;justify-content:center;flex:none}
@@ -197,7 +197,7 @@ footer{border-top:1px solid var(--border);padding:26px 0;text-align:center;color
   .hero{padding:92px 0 44px;min-height:auto}
   .hero-grid{gap:24px}
   .hero-photo{order:-1}
-  .hero-photo .frame{border-radius:20px;box-shadow:0 24px 60px -24px rgba(255,90,28,.4)}
+  .hero-photo .frame{border-radius:20px;box-shadow:0 24px 60px -24px rgba(255,200,46,.4)}
   .hero-photo img{height:56vw;min-height:290px;max-height:400px;object-position:center 18%}
   .hero-photo .tag{left:12px;bottom:14px;padding:10px 14px;border-radius:14px}
   .hero-photo .avail,.hero-photo .tag{display:none}
@@ -228,6 +228,16 @@ footer{border-top:1px solid var(--border);padding:26px 0;text-align:center;color
 .reel .thumb-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1;transition:transform .5s}
 .reel:hover .thumb-img{transform:scale(1.06)}
 .vid-modal{position:fixed;inset:0;z-index:200;display:flex;align-items:center;justify-content:center;padding:20px;background:rgba(6,4,3,.88);backdrop-filter:blur(6px);animation:vidfade .25s both}
+/* pop-up confirmation d'envoi du formulaire */
+.send-popup{position:fixed;inset:0;z-index:300;display:flex;align-items:center;justify-content:center;padding:20px;background:rgba(6,4,3,.88);backdrop-filter:blur(6px);animation:vidfade .25s both}
+.send-popup[hidden]{display:none}
+.send-box{background:var(--black);border:1px solid var(--border);border-radius:18px;padding:34px 38px;text-align:center;max-width:380px;box-shadow:0 30px 80px -20px rgba(0,0,0,.7)}
+.send-ic{width:56px;height:56px;margin:0 auto 16px;border-radius:50%;background:var(--orange);color:#000;display:flex;align-items:center;justify-content:center}
+.send-box b{display:block;font-family:var(--display);font-size:1.5rem;text-transform:uppercase;letter-spacing:.04em;color:var(--fg)}
+.send-box p{margin:10px 0 20px;color:var(--muted);font-size:.9rem;line-height:1.5}
+.send-close{background:var(--orange);color:#000;border:0;border-radius:999px;font-family:var(--mono);font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:10px 22px;cursor:pointer;transition:transform .2s}
+.send-close:hover{transform:scale(1.06)}
+.contact-form .submit[disabled]{opacity:.55;cursor:wait}
 .vid-modal[hidden]{display:none}
 @keyframes vidfade{from{opacity:0}to{opacity:1}}
 .vid-box{position:relative;width:min(1000px,100%);background:#000;border:1px solid var(--border);border-radius:16px;overflow:hidden;box-shadow:0 30px 80px -20px rgba(0,0,0,.8);animation:vidpop .3s both}
