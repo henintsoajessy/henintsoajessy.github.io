@@ -4,6 +4,8 @@ Règle : un fichier markdown est créé avant chaque tâche, puis coché quand e
 
 ## Terminé
 
+- [ ] **Filtres par ratio + categorie VSL + ordre motion** — verifie via canonical YouTube : 7 shorts (KZ60, YELA8, 40C2, csV3, -IbB, o6mH, eJgB) en « court », 7 en 16:9 (T07B, B692, wn5d, spYq, bqBq, qQZb, QzkI) en « long ». Filtres multiples par carte (data-cat espace-separe, JS par inclusion). Boutons : Tous / Long / Court / VSL / Motion design / Ads (UGC supprime). VSL = categorie propre (Perf Impact, Diane AI). Motion : Motivation → DFS (milieu) → Location voiture (3e). Cache v=7.
+
 - [x] **5 nouveaux liens + regroupement par categorie** — cartes ajoutees : Ads Facebook TERRAIA (`-IbBEc14zR0`), ADS Honaka Cosmetics (`o6mHZ4lVugk`), Reel SoShiny (`eJgBIElUomc`), Motion design Location Voiture (`qQZbYoGb9WM`), VSL Diane AI (`QzkIkCzcuxE`). Grille regroupee par categorie (Ads → Long → Motion → Reseaux sociaux → Clip), « BAXTER Ofisialy » supprime de tous les infos, badge Axon → « Faceless Youtube » (filtre long conserve), carte Cheveux reclassee Reel Instagram (resaux sociaux), DFS → « Motion design CTA ». Commit `edf680e`, verifie en live.
 
 - [x] **Filtres vidéos + integration 6 liens YT** — cartes sans lien supprimees, 6 nouvelles videos (T07BocIzbpE, B692t330zKU, KZ60WdVDBNc, YELA8J6fipI, 40C2pIdbZ9s, csV3lhTnxQE), boutons de filtre en haut (Tous / Long / Court / Motion design / Ads / UGC), clip Manantena en derniere carte. Commit `e801950`.

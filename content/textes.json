@@ -29,8 +29,8 @@
   "url": "https://VOTRE-DOMAINE.com/",
   "projets": [
     {
-      "cat": "Publicité",
-      "filtre": "ads",
+      "cat": "VSL",
+      "filtre": "long vsl",
       "titre": "VSL — Perf Impact",
       "infos": "Video sales letter",
       "format": "r-third",
@@ -39,7 +39,7 @@
     },
     {
       "cat": "Publicité",
-      "filtre": "ads",
+      "filtre": "court ads",
       "titre": "Ads Facebook — TERRAIA",
       "infos": "Publicité Facebook",
       "format": "r-third",
@@ -48,7 +48,7 @@
     },
     {
       "cat": "Publicité",
-      "filtre": "ads",
+      "filtre": "court ads",
       "titre": "ADS — Honaka Cosmetics",
       "infos": "Publicité cosmétiques",
       "format": "r-third",
@@ -56,8 +56,8 @@
       "video": "o6mHZ4lVugk"
     },
     {
-      "cat": "Publicité",
-      "filtre": "ads",
+      "cat": "VSL",
+      "filtre": "long vsl",
       "titre": "VSL — Diane AI",
       "infos": "Video sales letter · Le Multipreneur",
       "format": "r-third",
@@ -84,7 +84,7 @@
     },
     {
       "cat": "Motion design",
-      "filtre": "motion",
+      "filtre": "court motion",
       "titre": "Reel Motion — Motivation",
       "infos": "Reel motion design",
       "format": "r-third",
@@ -93,21 +93,21 @@
     },
     {
       "cat": "Motion design",
-      "filtre": "motion",
-      "titre": "Motion design — Location voiture",
-      "infos": "Motion design 3D",
-      "format": "r-third",
-      "fond": "t6",
-      "video": "qQZbYoGb9WM"
-    },
-    {
-      "cat": "Motion design",
-      "filtre": "motion",
+      "filtre": "long motion",
       "titre": "Motion Design ( DFS )",
       "infos": "Motion design CTA",
       "format": "r-third",
       "fond": "t2",
       "video": "spYqHkKZIEg"
+    },
+    {
+      "cat": "Motion design",
+      "filtre": "long motion",
+      "titre": "Motion design — Location voiture",
+      "infos": "Motion design 3D",
+      "format": "r-third",
+      "fond": "t6",
+      "video": "qQZbYoGb9WM"
     },
     {
       "cat": "Réseaux sociaux",

@@ -41,7 +41,7 @@ if(matchMedia('(pointer:fine) and (prefers-reduced-motion:no-preference)').match
     btns.forEach(x=>x.classList.toggle('active',x===b));
     const f=b.dataset.f;
     document.querySelectorAll('.reel[data-cat]').forEach(c=>{
-      c.classList.toggle('hide',f!=='all'&&c.dataset.cat!==f);
+      c.classList.toggle('hide',f!=='all'&&!c.dataset.cat.split(' ').includes(f));
     });
   }));
 })();
