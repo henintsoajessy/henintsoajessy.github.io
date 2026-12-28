@@ -4,6 +4,7 @@ Règle : un fichier markdown est créé avant chaque tâche, puis coché quand e
 
 ## En cours
 
+- [x] **Retour accent site a l'orange original** — le jaune #FFC82E ne plut pas : --orange revert #FF5A1C, --orange2 #FF7A3C, rgba(255,90,28) (style.css + effets.css), cache v=10. CV deja en orange #FF5A1C = coherent. Commit `173c28e`.
 - [x] **Formulaire contact : AJAX + pop-up + copie _cc** — action passee sur `formsubmit.co/ajax/<hash>` (plus de page « Thanks! », plus de reload) ; bouton « Envoi en cours… » pendant le fetch ; pop-up sombre « Message envoyé ! » (fermeture par clic/Esc/Fermer) ; le visiteur reste a sa position de scroll ; champ cache `_cc` = henintsoajessy123@gmail.com pour que la deuxieme boite recoive chaque envoi ; cache v=9. Commit `51f95f2`, live verifie (action ajax + _cc presents).
 
 ## Terminé
