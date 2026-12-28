@@ -4,7 +4,7 @@ Règle : un fichier markdown est créé avant chaque tâche, puis coché quand e
 
 ## Terminé
 
-- [ ] **Frise « Derriere les images » recalée sur le CV** — dates/titres/descriptions : 2015 PREMIER DESIGN (Graphiste Formabilis, Instagram) → 2023 IT UNIVERSITY (licence graphisme & design web, « je bosse a l'IT University » : UI/UX, identites visuelles, sites responsives) → 2025 FREELANCE (monteur video freelance depuis aout 2025, la science du cyclisme + pubs + clips) → 2026 AUJOURD'HUI (garde). Pas de bac. Source : CV/(NIRINA HENINTSOA JESSY).pdf.
+- [x] **Frise « Derriere les images » recalée sur le CV** — dates/titres/descriptions : 2015 PREMIER DESIGN (Graphiste Formabilis, Instagram) → 2023 IT UNIVERSITY (licence graphisme & design web, « je bosse a l'IT University » : UI/UX, identites visuelles, sites responsives) → 2025 FREELANCE (monteur video freelance depuis aout 2025, la science du cyclisme + pubs + clips) → 2026 AUJOURD'HUI (garde). Pas de bac. Source : CV/(NIRINA HENINTSOA JESSY).pdf. Commit `cc366ee`, verifie en live.
 
 - [x] **Long : cycliste 1er + faceless 3e ; spots 2e/3e motion ; categories Reseaux sociaux + Youtube** — ordre grille : Cyclistes, VSL Perf, Epaules 3D, VSL Diane. Dans Long : cycliste 1er, faceless 3e. DFS + voiture = 2e/3e du filtre Motion (filtre « spot motion »). Carte « Reseaux sociaux » (EVA, micro-trottoir, SoShiny, cheveux) en plus de Court (« court social »). Categorie « Youtube » (cycliste + epaules 3D) avant « Clip musique ». Boutons finaux : Tous / Long / Court / VSL / Faceless / Spot Publicitaire / Motion design / Ads / Reseaux sociaux / Youtube / Clip musique. Commit `30e7fee`, verifie en live.
 
