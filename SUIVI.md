@@ -4,7 +4,7 @@ Règle : un fichier markdown est créé avant chaque tâche, puis coché quand e
 
 ## Terminé
 
-- [ ] **Ordre cartes + categories Faceless / Spot Publicitaire / Clip musique** — ordre : 9 Erreurs Cyclistes (1er, sans filtre), VSL Perf Impact (2e), VSL Diane AI (3e), Epaules 3D (4e, filtre « faceless »). DFS + Location voiture → categorie « Spot Publicitaire » (filtre spot). Manantena → filtre « clip » seul. Boutons : Tous / Long / Court / VSL / Faceless / Spot Publicitaire / Motion design / Ads / Clip musique. Long = les 2 VSL uniquement (ads/Honaka/Cyclistes exclus).
+- [x] **Ordre cartes + categories Faceless / Spot Publicitaire / Clip musique** — ordre : 9 Erreurs Cyclistes (1er, sans filtre), VSL Perf Impact (2e), VSL Diane AI (3e), Epaules 3D (4e, filtre « faceless »). DFS + Location voiture → categorie « Spot Publicitaire » (filtre spot). Manantena → filtre « clip » seul. Boutons : Tous / Long / Court / VSL / Faceless / Spot Publicitaire / Motion design / Ads / Clip musique. Long = les 2 VSL uniquement (ads/Honaka/Cyclistes exclus). Commit `1774041`, verifie en live.
 
 - [x] **Filtres par ratio + categorie VSL + ordre motion** — verifie via canonical YouTube : 7 shorts (KZ60, YELA8, 40C2, csV3, -IbB, o6mH, eJgB) en « court », 7 en 16:9 (T07B, B692, wn5d, spYq, bqBq, qQZb, QzkI) en « long ». Filtres multiples par carte (data-cat espace-separe, JS par inclusion). Boutons : Tous / Long / Court / VSL / Motion design / Ads (UGC supprime). VSL = categorie propre (Perf Impact, Diane AI). Motion : Motivation → DFS (milieu) → Location voiture (3e). Cache v=7. Commit `dca9641`, verifie en live.
 
