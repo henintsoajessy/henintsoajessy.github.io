@@ -4,6 +4,8 @@ Règle : un fichier markdown est créé avant chaque tâche, puis coché quand e
 
 ## Terminé
 
+- [ ] **Frise « Derriere les images » recalée sur le CV** — dates/titres/descriptions : 2015 PREMIER DESIGN (Graphiste Formabilis, Instagram) → 2023 IT UNIVERSITY (licence graphisme & design web, « je bosse a l'IT University » : UI/UX, identites visuelles, sites responsives) → 2025 FREELANCE (monteur video freelance depuis aout 2025, la science du cyclisme + pubs + clips) → 2026 AUJOURD'HUI (garde). Pas de bac. Source : CV/(NIRINA HENINTSOA JESSY).pdf.
+
 - [x] **Long : cycliste 1er + faceless 3e ; spots 2e/3e motion ; categories Reseaux sociaux + Youtube** — ordre grille : Cyclistes, VSL Perf, Epaules 3D, VSL Diane. Dans Long : cycliste 1er, faceless 3e. DFS + voiture = 2e/3e du filtre Motion (filtre « spot motion »). Carte « Reseaux sociaux » (EVA, micro-trottoir, SoShiny, cheveux) en plus de Court (« court social »). Categorie « Youtube » (cycliste + epaules 3D) avant « Clip musique ». Boutons finaux : Tous / Long / Court / VSL / Faceless / Spot Publicitaire / Motion design / Ads / Reseaux sociaux / Youtube / Clip musique. Commit `30e7fee`, verifie en live.
 
 - [x] **Ordre cartes + categories Faceless / Spot Publicitaire / Clip musique** — ordre : 9 Erreurs Cyclistes (1er, sans filtre), VSL Perf Impact (2e), VSL Diane AI (3e), Epaules 3D (4e, filtre « faceless »). DFS + Location voiture → categorie « Spot Publicitaire » (filtre spot). Manantena → filtre « clip » seul. Boutons : Tous / Long / Court / VSL / Faceless / Spot Publicitaire / Motion design / Ads / Clip musique. Long = les 2 VSL uniquement (ads/Honaka/Cyclistes exclus). Commit `1774041`, verifie en live.
