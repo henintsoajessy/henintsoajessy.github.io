@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>CV — Nirina Henintsoa Jessy</title>
+<!--
+  CV ÉDITALBE — modifie librement le texte ci-dessous (entre balises),
+  puis ré-exporte en PDF avec Edge :
+  msedge --headless --disable-gpu --print-to-pdf="CV.pdf" --no-pdf-header-footer "cv-editable.html"
+-->
+<style>
+  @page { size: A4; margin: 0; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 210mm; height: 297mm; }
+  body { font-family: Arial, Helvetica, sans-serif; display: flex; color: #333; background: #fff; }
+
+  /* ===== COLONNE GAUCHE (sidebar) ===== */
+  .side { width: 38%; background: #2B2B2B; color: #fff; padding: 9mm 6mm 9mm 8mm; position: relative; }
+  .side::after { content: ""; position: absolute; top: 0; right: 0; width: 1px; height: 100%; background: #888; }
+  .photo { width: 42mm; height: 42mm; margin: 2mm auto 7mm; border-radius: 50%; border: 1.6mm solid #fff; overflow: hidden; }
+  .photo img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; }
+
+  .side section { position: relative; padding-left: 6mm; margin-bottom: 6mm; }
+  .side section::before { content: ""; position: absolute; left: 0; top: 1mm; width: 1.6mm; height: 7mm; border-radius: 1mm; background: #F5B800; }
+  .side h2 { font-size: 10.5pt; font-weight: bold; text-transform: uppercase; letter-spacing: .06em; display: flex; align-items: center; gap: 2.5mm; margin-bottom: 3.5mm; }
+  .side h2 svg { width: 5mm; height: 5mm; fill: #fff; flex: none; }
+  .side .row { display: flex; align-items: flex-start; gap: 2.5mm; margin-bottom: 2.6mm; font-size: 8.6pt; color: #ddd; line-height: 1.35; word-break: break-all; }
+  .side .row svg { width: 3.6mm; height: 3.6mm; fill: #F5B800; flex: none; margin-top: .4mm; }
+  .side .ref { margin-bottom: 3.5mm; font-size: 8.6pt; color: #ccc; line-height: 1.4; }
+  .side .ref b { color: #fff; font-size: 9pt; display: block; }
+  .side .ref i { color: #aaa; }
+  .side .ref span { color: #ddd; word-break: break-all; }
+  .side .edu { margin-bottom: 3.5mm; font-size: 8.6pt; color: #ccc; line-height: 1.4; }
+  .side .edu b { color: #fff; font-size: 9pt; display: block; }
+  .dash { border: none; border-top: .4mm dashed #777; margin: 1mm 0 5mm; }
+
+  /* ===== COLONNE DROITE ===== */
+  .main { width: 62%; background: #fff; position: relative; padding-bottom: 9mm; }
+  .main::before { content: ""; position: absolute; top: 0; left: 0; width: 1px; height: 100%; background: #000; }
+  .band { background: #ECECEC; padding: 7mm 8mm 6mm; }
+  .band h1 { font-size: 21pt; font-weight: 800; color: #111; letter-spacing: .01em; }
+  .band h1 span { color: #F5B800; }
+  .band p { margin-top: 2mm; font-size: 9.5pt; color: #777; text-transform: uppercase; letter-spacing: .35em; }
+
+  .main section { padding: 5.5mm 8mm 0 11mm; position: relative; }
+  .main section::before { content: ""; position: absolute; left: 8mm; top: 6.5mm; width: 1.6mm; height: 7mm; border-radius: 1mm; background: #F5B800; }
+  .main h2 { font-size: 11.5pt; font-weight: bold; text-transform: uppercase; color: #222; display: flex; align-items: center; gap: 2.5mm; margin-bottom: 3mm; }
+  .main h2 svg { width: 5mm; height: 5mm; fill: #F5B800; flex: none; }
+  .main .about { font-size: 9pt; color: #555; line-height: 1.55; text-align: justify; }
+
+  .exp { margin-bottom: 4mm; }
+  .exp .top { display: flex; justify-content: space-between; align-items: baseline; gap: 3mm; }
+  .exp .top b { font-size: 9.5pt; color: #111; text-transform: uppercase; }
+  .exp .top span { font-size: 8.4pt; color: #666; white-space: nowrap; }
+  .exp i { display: block; font-size: 8.6pt; color: #777; margin: .8mm 0 1.2mm; }
+  .exp p { font-size: 8.8pt; color: #555; line-height: 1.5; text-align: justify; }
+
+  .skills { display: flex; gap: 8mm; }
+  .skills ul { list-style: none; flex: 1; }
+  .skills li { margin-bottom: 3.2mm; }
+  .skills li b { display: block; font-size: 8.6pt; color: #333; margin-bottom: 1.2mm; }
+  .gauge { height: 2.2mm; border-radius: 1.1mm; background: #DDD; overflow: hidden; }
+  .gauge i { display: block; height: 100%; border-radius: 1.1mm; background: #F5B800; }
+</style>
+</head>
+<body>
+
+<!-- ================= SIDEBAR ================= -->
+<aside class="side">
+  <div class="photo"><img src="../images/photo.png" alt="Henintsoa Jessy"></div>
+
+  <section>
+    <h2><svg viewBox="0 0 24 24"><path d="M12 12a5 5 0 1 0-5-5 5 5 0 0 0 5 5zm0 2c-4 0-8 2-8 5v3h16v-3c0-3-4-5-8-5z"/></svg>Contactez-moi</h2>
+    <div class="row"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.2 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .6 3.6 1 1 0 0 1-.3 1z"/></svg>038 76 943 76</div>
+    <div class="row"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.2 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .6 3.6 1 1 0 0 1-.3 1z"/></svg>037 92 168 10</div>
+    <div class="row"><svg viewBox="0 0 24 24"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zm8 7L4 6v12h16V6z"/></svg>henintsoajessy123@gmail.com</div>
+    <div class="row"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 1 7 7c0 5-7 13-7 13S5 14 5 9a7 7 0 0 1 7-7zm0 9.5A2.5 2.5 0 1 0 9.5 9 2.5 2.5 0 0 0 12 11.5z"/></svg>IVB 1054 ANDOHARANOFOTSY</div>
+  </section>
+
+  <hr class="dash">
+
+  <section>
+    <h2><svg viewBox="0 0 24 24"><path d="M9 12a4 4 0 1 0-4-4 4 4 0 0 0 4 4zm8 0a3 3 0 1 0-3-3 3 3 0 0 0 3 3zM2 20v-1c0-2.7 3.1-4 7-4s7 1.3 7 4v1zm15.5 0v-1a5.6 5.6 0 0 0-2.4-4.4c2.9.2 5.4 1.3 5.4 4.4v1z"/></svg>Références</h2>
+    <div class="ref"><b>JAZZ RABIBISOA</b><i>( Professeurs )</i><br><span>https://www.behance.net/jazzrabibisoa</span></div>
+    <div class="ref"><b>ANTONIN ALBOUY</b><i>( Client )</i><br><span>https://www.youtube.com/@lascienceducyclisme9032</span></div>
+  </section>
+
+  <hr class="dash">
+
+  <section>
+    <h2><svg viewBox="0 0 24 24"><path d="M12 3 1 9l11 6 9-4.9V17h2V9zm-7 11.2V19l7 3.8 7-3.8v-4.8L12 18z"/></svg>Education</h2>
+    <div class="edu"><b>LYCÉE ANDOHARANOFOTSY</b>BACCALAURÉAT (BACC)<br>2020 - 2022</div>
+    <div class="edu"><b>IT UNIVERSITY</b>EN COURS DE LICENCE<br>2023 - 2025</div>
+  </section>
+</aside>
+
+<!-- ================= CONTENU ================= -->
+<main class="main">
+  <header class="band">
+    <h1>NIRINA HENINTSOA <span>JESSY</span></h1>
+    <p>Graphiste &amp; Designer Web</p>
+  </header>
+
+  <section>
+    <h2><svg viewBox="0 0 24 24"><path d="M12 12a5 5 0 1 0-5-5 5 5 0 0 0 5 5zm0 2c-4 0-8 2-8 5v3h16v-3c0-3-4-5-8-5z"/></svg>À propos de moi</h2>
+    <p class="about">Étudiant en troisième année de graphisme et design web à l’Université IT. Passionné par la création visuelle et le développement web, je recherche un stage pour mettre en pratique mes compétences et participer à des projets créatifs ambitieux.</p>
+  </section>
+
+  <section>
+    <h2><svg viewBox="0 0 24 24"><path d="M10 2h4a2 2 0 0 1 2 2v2h4a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4V4a2 2 0 0 1 2-2zm0 4h4V4h-4z"/></svg>Expérience professionnelle</h2>
+    <div class="exp">
+      <div class="top"><b>Monteur vidéo freelance</b><span>2025 - ( Août - Présent )</span></div>
+      <i>la science de cyclisme</i>
+      <p>Montage vidéo pour une chaîne YouTube spécialisée dans la science du cyclisme et création de publicités, avec production de contenus visuels professionnels et optimisation de la qualité narrative et visuelle.</p>
+    </div>
+    <div class="exp">
+      <div class="top"><b>Graphic Designer</b><span>2015 - ( Septembre )</span></div>
+      <i>Formabilis</i>
+      <p>Création de contenus visuels et montage vidéo pour le compte Instagram de Formabilis. Conception graphique des publications et réalisation de vidéos engageantes pour optimiser la présence digitale de la marque.</p>
+    </div>
+    <div class="exp">
+      <div class="top"><b>Projet académique</b><span>2023 - 2025</span></div>
+      <i>IT UNIVERSITY</i>
+      <p>Participation à divers projets de design graphique et de développement web dans le cadre de la formation. Conception d’interfaces utilisateurs, création d’identités visuelles et réalisation de sites web responsives en collaboration avec une équipe.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 10 10h-10zm2-2v8h8a10 10 0 0 0-8-8z"/></svg>Compétences</h2>
+    <div class="skills">
+      <ul>
+        <li><b>Adobe Photoshop</b><div class="gauge"><i style="width:90%"></i></div></li>
+        <li><b>Adobe Premiere Pro</b><div class="gauge"><i style="width:85%"></i></div></li>
+        <li><b>Adobe Illustrator</b><div class="gauge"><i style="width:80%"></i></div></li>
+      </ul>
+      <ul>
+        <li><b>JavaScript</b><div class="gauge"><i style="width:60%"></i></div></li>
+        <li><b>Figma</b><div class="gauge"><i style="width:75%"></i></div></li>
+        <li><b>UI / UX Design</b><div class="gauge"><i style="width:70%"></i></div></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+</body>
+</html>
