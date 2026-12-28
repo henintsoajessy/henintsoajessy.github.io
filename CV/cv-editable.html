@@ -4,9 +4,8 @@
 <meta charset="utf-8">
 <title>CV — Nirina Henintsoa Jessy</title>
 <!--
-  CV ÉDITALBE — modifie librement le texte ci-dessous (entre balises),
-  puis ré-exporte en PDF avec Edge :
-  msedge --headless --disable-gpu --print-to-pdf="CV.pdf" --no-pdf-header-footer "cv-editable.html"
+  CV ÉDITABLE — modifie le texte entre balises, puis ré-exporte en PDF :
+  msedge --headless --disable-gpu --no-pdf-header-footer --print-to-pdf="CV.pdf" --no-pdf-header-footer "cv-editable.html"
 -->
 <style>
   @page { size: A4; margin: 0; }
@@ -14,53 +13,65 @@
   html, body { width: 210mm; height: 297mm; }
   body { font-family: Arial, Helvetica, sans-serif; display: flex; color: #333; background: #fff; }
 
-  /* ===== COLONNE GAUCHE (sidebar) ===== */
-  .side { width: 38%; background: #2B2B2B; color: #fff; padding: 9mm 6mm 9mm 8mm; position: relative; }
-  .side::after { content: ""; position: absolute; top: 0; right: 0; width: 1px; height: 100%; background: #888; }
-  .photo { width: 42mm; height: 42mm; margin: 2mm auto 7mm; border-radius: 50%; border: 1.6mm solid #fff; overflow: hidden; }
+  /* ===== SIDEBAR (colonne sombre) ===== */
+  .side { width: 38%; background: #2B2B2B; color: #fff; padding: 14mm 7mm 9mm 13mm; position: relative; }
+  /* ligne grise verticale, bord gauche de la sidebar, pleine hauteur */
+  .side::before { content: ""; position: absolute; left: 6mm; top: 0; bottom: 0; width: .5mm; background: #666; }
+
+  .photo { width: 46mm; height: 46mm; margin: 0 auto 9mm; border-radius: 50%; border: 1.8mm solid #fff; overflow: hidden; position: relative; z-index: 1; }
   .photo img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; }
 
-  .side section { position: relative; padding-left: 6mm; margin-bottom: 6mm; }
-  .side section::before { content: ""; position: absolute; left: 0; top: 1mm; width: 1.6mm; height: 7mm; border-radius: 1mm; background: #F5B800; }
-  .side h2 { font-size: 10.5pt; font-weight: bold; text-transform: uppercase; letter-spacing: .06em; display: flex; align-items: center; gap: 2.5mm; margin-bottom: 3.5mm; }
-  .side h2 svg { width: 5mm; height: 5mm; fill: #fff; flex: none; }
-  .side .row { display: flex; align-items: flex-start; gap: 2.5mm; margin-bottom: 2.6mm; font-size: 8.6pt; color: #ddd; line-height: 1.35; word-break: break-all; }
-  .side .row svg { width: 3.6mm; height: 3.6mm; fill: #F5B800; flex: none; margin-top: .4mm; }
-  .side .ref { margin-bottom: 3.5mm; font-size: 8.6pt; color: #ccc; line-height: 1.4; }
-  .side .ref b { color: #fff; font-size: 9pt; display: block; }
+  .side section { position: relative; padding-left: 8mm; margin-bottom: 7mm; }
+  /* rectangle jaune arrondi sur la ligne grise, en tête de chaque section */
+  .side section::before { content: ""; position: absolute; left: 5.2mm; top: .5mm; width: 1.8mm; height: 8mm; border-radius: 1mm; background: #F5B800; }
+  .side h2 { font-size: 12pt; font-weight: bold; text-transform: uppercase; letter-spacing: .05em; display: flex; align-items: center; gap: 3mm; margin-bottom: 4.5mm; }
+  .side h2 svg { width: 5.5mm; height: 5.5mm; fill: #fff; flex: none; }
+
+  .side .row, .side .ref, .side .edu { position: relative; }
+  /* petit point jaune sur chaque ligne d'info */
+  .side .row::before, .side .ref::before, .side .edu::before { content: ""; position: absolute; left: -3.6mm; top: 1.3mm; width: 1.8mm; height: 1.8mm; border-radius: 50%; background: #F5B800; }
+
+  .side .row { display: flex; align-items: flex-start; gap: 2.5mm; margin-bottom: 3mm; font-size: 8.8pt; color: #ddd; line-height: 1.4; word-break: break-all; }
+  .side .row svg { width: 3.8mm; height: 3.8mm; fill: #F5B800; flex: none; margin-top: .3mm; }
+  .side .ref { margin-bottom: 4mm; font-size: 8.8pt; color: #ccc; line-height: 1.45; }
+  .side .ref b { color: #fff; font-size: 9.5pt; display: block; }
   .side .ref i { color: #aaa; }
   .side .ref span { color: #ddd; word-break: break-all; }
-  .side .edu { margin-bottom: 3.5mm; font-size: 8.6pt; color: #ccc; line-height: 1.4; }
-  .side .edu b { color: #fff; font-size: 9pt; display: block; }
-  .dash { border: none; border-top: .4mm dashed #777; margin: 1mm 0 5mm; }
+  .side .edu { margin-bottom: 4mm; font-size: 8.8pt; color: #ccc; line-height: 1.45; }
+  .side .edu b { color: #fff; font-size: 9.5pt; display: block; }
+  .dash { border: none; border-top: .4mm dashed #888; margin: 2mm 0 6mm 8mm; }
 
   /* ===== COLONNE DROITE ===== */
   .main { width: 62%; background: #fff; position: relative; padding-bottom: 9mm; }
-  .main::before { content: ""; position: absolute; top: 0; left: 0; width: 1px; height: 100%; background: #000; }
-  .band { background: #ECECEC; padding: 7mm 8mm 6mm; }
-  .band h1 { font-size: 21pt; font-weight: 800; color: #111; letter-spacing: .01em; }
+  /* BARRE NOIRE : spine verticale pleine hauteur, dans la colonne blanche */
+  .main::before { content: ""; position: absolute; left: 13mm; top: 0; bottom: 0; width: .9mm; background: #000; }
+
+  .band { background: #ECECEC; padding: 9mm 8mm 8mm 24mm; }
+  .band h1 { font-size: 22pt; font-weight: 800; color: #111; letter-spacing: .01em; }
   .band h1 span { color: #F5B800; }
-  .band p { margin-top: 2mm; font-size: 9.5pt; color: #777; text-transform: uppercase; letter-spacing: .35em; }
+  .band p { margin-top: 2.5mm; font-size: 9.5pt; color: #777; text-transform: uppercase; letter-spacing: .35em; }
 
-  .main section { padding: 5.5mm 8mm 0 11mm; position: relative; }
-  .main section::before { content: ""; position: absolute; left: 8mm; top: 6.5mm; width: 1.6mm; height: 7mm; border-radius: 1mm; background: #F5B800; }
-  .main h2 { font-size: 11.5pt; font-weight: bold; text-transform: uppercase; color: #222; display: flex; align-items: center; gap: 2.5mm; margin-bottom: 3mm; }
-  .main h2 svg { width: 5mm; height: 5mm; fill: #F5B800; flex: none; }
-  .main .about { font-size: 9pt; color: #555; line-height: 1.55; text-align: justify; }
+  .main section { padding: 7mm 9mm 0 24mm; position: relative; }
+  /* rectangle jaune arrondi posé sur la barre noire, en tête de chaque section */
+  .main section::before { content: ""; position: absolute; left: 12.1mm; top: 8mm; width: 2.6mm; height: 8mm; border-radius: 1.2mm; background: #F5B800; }
+  .main h2 { font-size: 12.5pt; font-weight: bold; text-transform: uppercase; color: #222; display: flex; align-items: center; gap: 3mm; margin-bottom: 4mm; }
+  .main h2 svg { width: 5.5mm; height: 5.5mm; fill: #F5B800; flex: none; }
+  .main .about { font-size: 9pt; color: #555; line-height: 1.6; text-align: justify; }
 
-  .exp { margin-bottom: 4mm; }
+  .exp { margin-bottom: 5.5mm; position: relative; }
+  .exp::before { content: ""; position: absolute; left: -11.4mm; top: 1.2mm; width: 1.8mm; height: 1.8mm; border-radius: 50%; background: #F5B800; }
   .exp .top { display: flex; justify-content: space-between; align-items: baseline; gap: 3mm; }
-  .exp .top b { font-size: 9.5pt; color: #111; text-transform: uppercase; }
-  .exp .top span { font-size: 8.4pt; color: #666; white-space: nowrap; }
-  .exp i { display: block; font-size: 8.6pt; color: #777; margin: .8mm 0 1.2mm; }
-  .exp p { font-size: 8.8pt; color: #555; line-height: 1.5; text-align: justify; }
+  .exp .top b { font-size: 10pt; color: #111; text-transform: uppercase; }
+  .exp .top span { font-size: 8.5pt; color: #666; white-space: nowrap; }
+  .exp i { display: block; font-size: 9pt; color: #777; margin: 1mm 0 1.5mm; }
+  .exp p { font-size: 8.8pt; color: #555; line-height: 1.55; text-align: justify; }
 
-  .skills { display: flex; gap: 8mm; }
+  .skills { display: flex; gap: 10mm; }
   .skills ul { list-style: none; flex: 1; }
-  .skills li { margin-bottom: 3.2mm; }
-  .skills li b { display: block; font-size: 8.6pt; color: #333; margin-bottom: 1.2mm; }
-  .gauge { height: 2.2mm; border-radius: 1.1mm; background: #DDD; overflow: hidden; }
-  .gauge i { display: block; height: 100%; border-radius: 1.1mm; background: #F5B800; }
+  .skills li { margin-bottom: 4mm; }
+  .skills li b { display: block; font-size: 8.8pt; color: #333; margin-bottom: 1.4mm; }
+  .gauge { height: 2.4mm; border-radius: 1.2mm; background: #DDD; overflow: hidden; }
+  .gauge i { display: block; height: 100%; border-radius: 1.2mm; background: #F5B800; }
 </style>
 </head>
 <body>
